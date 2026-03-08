@@ -1,6 +1,9 @@
-# blood-donation-website-project
+# blood-donation-website-project------
+
+
 👑 Owner Dashboard — Maharab Hasan
-Feature	Description
+
+😊
 Owner Profile Card	Shows "Maharab Hasan" with Owner, Developer, Administrator badges
 Dashboard Stats	Total donors, blood requests, cities, security status
 Blood Group Distribution	Visual bar chart showing donor distribution by blood type
@@ -9,6 +12,7 @@ Requests Table	All blood requests with urgency color coding
 Security Log	Tracks all login attempts, registrations, deletions, etc.
 Settings Panel	Change password, delete data, reset everything
 Login:	Username: admin / Password: maharab2025
+
 🔐 Security Features
 Feature	How It Works
 Input Sanitization	All user inputs are cleaned to prevent XSS attacks
@@ -20,7 +24,9 @@ Password Strength Meter	Visual bar shows weak/medium/strong passwords
 Security Meta Tags	X-Frame-Options, Content-Type protection
 Security Log	Every action is tracked (logins, deletions, searches)
 Password Toggle	Show/hide password on login page
+
 📖 Demo / How to Use Tutorial
+
 Feature	Description
 Welcome Modal	Pops up on first visit with tour option
 How to Use Section	6 beautiful step-by-step cards explaining every feature
